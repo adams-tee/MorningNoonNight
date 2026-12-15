@@ -30,7 +30,7 @@ async def retrieve_topic(topic: str):
     try:
         # Retrieve available topics from Bible API
         available_topics = await get_all_topics()
-        available_topics = available_topics["topics"]
+        available_topics = available_topics["data"]
 
         # Validate selected topic
         if topic not in available_topics:
